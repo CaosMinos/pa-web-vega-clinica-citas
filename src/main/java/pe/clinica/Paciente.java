@@ -11,6 +11,6 @@ public class Paciente {
     }
 
     public boolean esValido() {
-        return nombre != null && !nombre.isBlank() && dni != null && dni.matches("\\d{8}");
+        return nombre != null && dni != null;
     }
 }
